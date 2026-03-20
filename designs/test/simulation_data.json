@@ -1,0 +1,57 @@
+{
+"meep":{
+    "_comment": "Parameters consumed by RunSimulation / run_simulation_upgrade.py",
+
+    "source_polarization": "linear_z",
+    "source_amplitude": 1.0,
+    "sim_dim": 1,
+
+    "lam": 1.5,
+    "dlam": 0.0,
+    "sim_lam_n": 1,
+    "even_lambdas": true,
+    "extra_lam": null,
+
+    "medium_high": 1.75,
+    "medium_low": 1.52,
+    "guide_index": 1.6,
+
+    "resolution": 40,
+    "guide_lenght": 2.0,
+    "pml_width": 2.0,
+    "design_width": 2.0,
+    "guide_width": 2.0,
+    "source_size": 3.0,
+    "opt_sensor_width": 3.0,
+
+    "Sy": 0.025,
+    "periodic": true,
+    "source_type": "continuous",
+
+    "runtime": 500,
+    "snapshot_time": 0.9270509831248422,
+
+  },
+"photoelectric":{
+    "_comment": "Parameters for Kukhtarev steady-state FEniCS solver",
+
+    "crystal": "BSO",
+
+    "mu":      3e-6,
+    "gamma_R": 1.65e-17,
+    "N_D":     1e25,
+    "N_A":     1e22,
+    "eps_r":   56.0,
+    "s":       1e-5,
+    "n0":      2.62,
+    "r_eff":   1.72e-12,
+    "T":       300.0,
+
+    "Lx":  1e-3,
+    "Ly":  1e-3,
+    "nx":  64,
+    "ny":  64,
+
+    "V_app": 0.0
+  }
+}
